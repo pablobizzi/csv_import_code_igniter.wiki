@@ -1,0 +1,1 @@
+An script that imports data from a CSV file and put in MySQL database.
